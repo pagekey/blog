@@ -37,8 +37,8 @@ const additionalServices = [
   ["Additional page", "$150"],
   ["Additional revision round", "$125"],
   ["Custom functionality", "Custom quote"],
-  ["Content entry / formatting", "$100/hour"],
-  ["Custom Development", "$100/hour"],
+  ["Content entry / formatting", "$150/hour"],
+  ["Custom Development", "$150/hour"],
 ];
 
 const supportIncludes = [
@@ -55,34 +55,34 @@ const portfolioProjects: {
   image: string;
   imageAlt: string;
 }[] = [
-  {
-    title: "JeannetteMills.com",
-    description:
-      "A website for author and leadership consultant Jeannette Mills, showcasing her book, consulting services, and approach to developing strong leaders.",
-    href: "https://jeannettemills.pagekey.io",
-    image: jeannetteMillsPreview,
-    imageAlt:
-      "Jeannette Mills website with her portrait and the headline Lead Boldly. Build what lasts.",
-  },
-  {
-    title: "AlliedRecyclingNJ.com",
-    description:
-      "A website for Allied Recycling in Mt. Holly, New Jersey, highlighting scrap metal recycling, hauling services, and an easy way to request a junk-car pickup.",
-    href: "https://alliedrecyclingnj.com",
-    image: alliedRecyclingPreview,
-    imageAlt:
-      "Allied Recycling homepage showcasing recycling and hauling services in New Jersey",
-  },
-  {
-    title: "GreenFellowFarms.com",
-    description:
-      "A website for GreenFellow Farms in Columbus, New Jersey, showcasing its butcher shop, beef shares, livestock buying, and hay offerings.",
-    href: "https://greenfellowfarms.com",
-    image: greenFellowFarmsPreview,
-    imageAlt:
-      "GreenFellow Farms homepage highlighting its farm offerings in Columbus, New Jersey",
-  },
-];
+    {
+      title: "JeannetteMills.com",
+      description:
+        "A website for author and leadership consultant Jeannette Mills, showcasing her book, consulting services, and approach to developing strong leaders.",
+      href: "https://jeannettemills.pagekey.io",
+      image: jeannetteMillsPreview,
+      imageAlt:
+        "Jeannette Mills website with her portrait and the headline Lead Boldly. Build what lasts.",
+    },
+    {
+      title: "AlliedRecyclingNJ.com",
+      description:
+        "A website for Allied Recycling in Mt. Holly, New Jersey, highlighting scrap metal recycling, hauling services, and an easy way to request a junk-car pickup.",
+      href: "https://alliedrecyclingnj.com",
+      image: alliedRecyclingPreview,
+      imageAlt:
+        "Allied Recycling homepage showcasing recycling and hauling services in New Jersey",
+    },
+    {
+      title: "GreenFellowFarms.com",
+      description:
+        "A website for GreenFellow Farms in Columbus, New Jersey, showcasing its butcher shop, beef shares, livestock buying, and hay offerings.",
+      href: "https://greenfellowfarms.com",
+      image: greenFellowFarmsPreview,
+      imageAlt:
+        "GreenFellow Farms homepage highlighting its farm offerings in Columbus, New Jersey",
+    },
+  ];
 
 const projectSteps = [
   {
@@ -373,7 +373,7 @@ export default function WebsitesPage() {
               Website Care &amp; Maintenance
             </h3>
             <p className="mt-2 text-4xl font-semibold tracking-tight text-white">
-              $75
+              $100
               <span className="text-base font-normal tracking-normal text-zinc-400">
                 /month
               </span>
@@ -381,10 +381,10 @@ export default function WebsitesPage() {
             <Checklist items={supportIncludes} className="mt-6" />
             <p className="mt-6 border-l-2 border-orange-400/60 pl-4 text-sm leading-relaxed text-zinc-400">
               Hosting and domain registration are separate costs and are not
-              included in the $75/month care and maintenance price.
+              included in the $100/month care and maintenance price.
             </p>
             <p className="mt-6 text-sm leading-relaxed text-zinc-400">
-              Additional support and development billed at $100/hour.
+              Additional support and development billed at $150/hour.
             </p>
           </div>
         </div>
