@@ -36,6 +36,8 @@ jobs:
       - name: Prepare Deployment
         run: |
           cp ./dist/index.html ./dist/404.html
+          mkdir -p ./dist/privacy
+          cp ./dist/index.html ./dist/privacy/index.html
           cp -r ./content ./dist/content
           echo "pagekey.io" > ./dist/CNAME
 

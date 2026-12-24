@@ -198,6 +198,9 @@ export default function Layout({
             <Link to="/support" className="hover:text-orange-300 transition-colors">
               Support
             </Link>
+            <Link to="/privacy" className="hover:text-orange-300 transition-colors">
+              Privacy
+            </Link>
             <a
               href="mailto:hello@pagekey.io"
               className="hover:text-orange-300 transition-colors"
